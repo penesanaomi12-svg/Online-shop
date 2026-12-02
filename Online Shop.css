@@ -1,0 +1,137 @@
+/*==== WHOLE PAGE ====*/
+body {
+    font-family:Arial, sans -serif;
+    background-color: #fff5f7;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+/*====HEADER====*/
+header {
+    background-color: #ff0066;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+header img{
+    border-radius: 50%;
+    border: 3px solid white;
+}
+/*==== NAVIGATION ==== */
+nav {
+    margin-top: 10px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+    background-color: #cc0052;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+/*==== MAIN ==== */
+main {
+max-width: 800px;
+margin: auto;
+padding: 20px;
+background-color: white;
+}
+h1 {
+    text-align: center;
+    color: #ff0066;
+}
+h2 {
+    color: #ff0066;
+    border-bottom: 5px;
+}
+h3 {
+    color: #333;
+}
+/* ==== PRODUCTS ====*/
+article {
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #ffcccc;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    background-color: #fffafa;
+}
+article img {
+    border-radius: 10px;
+    width: 250px;
+}
+/* ==== FIGURE CAPTION ====*/
+figcaption {
+    font-style: italic;
+    color: #777;
+    margin-top: 5PX;
+    font-size: 14PX;
+}
+/* ==== BUTTON ====*/
+button {
+    background-color: #ff0066;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #cc0052;
+}
+/* ==== FORM - JOIN ME ====*/
+#join {
+    background-color: #ffe6ef;
+    padding: 20px;
+    border-radius: 15px;
+}
+label {
+    font-weight: bold;
+    color: 333;
+}
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ff99bb;
+    border-radius: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+input:focus, select:focus {
+    border: 2px solid #ff0066;
+    outline: border-box';
+}
+input:focus, select:focus {
+    border: 2px solid #ff0066;
+    outline: none;
+}
+/* ==== FOOTER ==== */
+footer {
+background-color: #333;
+color: white;
+text-align: center;
+padding: 15PX;
+}
+/* ==== LINE====*/
+hr {
+    border: none;
+    border-top: 1px dashed #ffb3cc;
+    margin: 25px 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
